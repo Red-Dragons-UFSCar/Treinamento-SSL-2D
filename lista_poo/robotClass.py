@@ -51,11 +51,13 @@ def main():
     meu_robo = Robot()
     print(f"Posição inicial: ({meu_robo.get_xPos()}, {meu_robo.get_yPos()}, {meu_robo.get_theta()})")
 
-    meu_robo.setPose(100, 200, 50)
+    meu_robo.setPose(100, 200, 45)
     print(f"Nova posição: ({meu_robo.get_xPos()}, {meu_robo.get_yPos()}, {meu_robo.get_theta()})")
 
     meu_robo.set_theta(1.57)
-    print(f"Orientação: {meu_robo.get_theta()}")
+    print(f"Nova orientação: {meu_robo.get_theta()}")
+
+    print(f"Nova posição: ({meu_robo.get_xPos()}, {meu_robo.get_yPos()}, {meu_robo.get_theta()})")
 
 # Teste da classe
 if __name__ == "__main__":
